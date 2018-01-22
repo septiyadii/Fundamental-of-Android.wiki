@@ -14,4 +14,6 @@ Adalah Sistem operasi tak bebas yang dikembangkan oleh **Symbian Ltd**. yang dir
 
 Kecuali Nokia N95 yang menggunakan **Symbian OS V9.2S**. Ponsel symbian S60 V5 dan symbian ^3 rata rata menggunakan **layar sentuh** kecuali **Nokia E6-00** dan **Nokia E7**. Ponsel symbian ^3 yang pertama meluncur adalah Nokia N8 dengan kamera 12 MP (Mega Pixel). Symbian ^3 mendapat pembaruan pertama yang disebut Symbian Anna. digunakan di ponsel Nokia X7-00 dan E6-00. sedangkan pembaruan terbaru disebut Symbian Belle. semua ponsel Symbian ^3 bisa diupgrade ke Symbian Belle.
 
+----------------------------------------------------------------------------------------------------------------
+
 Android juga menjadi pilihan bagi perusahaan teknologi yang menginginkan sistem operasi berbiaya rendah, bisa dikustomisasi, dan ringan untuk perangkat berteknologi tinggi tanpa harus mengembangkannya dari awal. Sifat Android yang terbuka juga telah mendorong munculnya sejumlah besar komunitas pengembang aplikasi untuk menggunakan kode sumber terbuka sebagai dasar proyek pembuatan aplikasi, dengan menambahkan fitur-fitur baru bagi pengguna tingkat lanjut atau mengoperasikan Android pada perangkat yang secara resmi dirilis dengan menggunakan sistem operasi lain.
