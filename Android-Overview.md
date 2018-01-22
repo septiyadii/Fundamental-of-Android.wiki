@@ -14,8 +14,8 @@ Kecuali `Nokia N95 yang menggunakan Symbian OS V9.2S`. Ponsel `Symbian S60 V5 da
 
 Android juga menjadi `pilihan` bagi perusahaan teknologi yang menginginkan `sistem operasi berbiaya rendah`, bisa dikustomisasi, dan ringan untuk perangkat berteknologi tinggi tanpa harus mengembangkannya dari awal. Sifat Android yang terbuka juga telah mendorong munculnya sejumlah besar komunitas pengembang aplikasi untuk menggunakan kode sumber terbuka sebagai dasar proyek pembuatan aplikasi, dengan menambahkan fitur-fitur baru bagi pengguna tingkat lanjut atau mengoperasikan Android pada perangkat yang secara resmi dirilis dengan menggunakan sistem operasi lain.
 
-Pada **November 2013**, **Android** menguasai **pangsa pasar telepon pintar global**, yang dipimpin oleh produk-produk Samsung, dengan **persentase 64%** pada bulan **Maret 2013**. Pada **Juli 2013**, terdapat **11.868 perangkat Android berbeda dengan beragam versi**. 
+Pada `November 2013`, Android `menguasai pangsa pasar telepon pintar global`, yang dipimpin oleh produk-produk Samsung, dengan `persentase 64* pada bulan Maret 2013`. Pada `Juli 2013`, terdapat `11.868 perangkat Android berbeda dengan beragam versi`. 
 
 ![](https://github.com/septiyadii/Fundamental-of-Android/blob/master/pictures/android-everview/android.jpg)
 
-Keberhasilan sistem operasi ini juga menjadikannya sebagai target ligitasi paten "perang telepon pintar" antar perusahaan-perusahaan teknologi. Hingga bulan Mei 2013, total 900 juta perangkat Android telah diaktifkan di seluruh dunia, dan 48 miliar aplikasi telah dipasang dari Google Play.
+Keberhasilan sistem operasi ini juga menjadikannya sebagai target ligitasi paten `Perang Telpon Pintar` antar perusahaan-perusahaan teknologi. Hingga `bulan Mei 2013`, total `900 juta perangkat Android` telah diaktifkan di seluruh dunia, dan `48 miliar aplikasi telah dipasang dari Google Play`.
