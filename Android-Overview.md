@@ -14,8 +14,10 @@ Adalah Sistem operasi tak bebas yang dikembangkan oleh **Symbian Ltd**. yang dir
 
 Kecuali Nokia N95 yang menggunakan **Symbian OS V9.2S**. Ponsel symbian S60 V5 dan symbian ^3 rata rata menggunakan **layar sentuh** kecuali **Nokia E6-00** dan **Nokia E7**. Ponsel symbian ^3 yang pertama meluncur adalah Nokia N8 dengan kamera 12 MP (Mega Pixel). Symbian ^3 mendapat pembaruan pertama yang disebut Symbian Anna. digunakan di ponsel Nokia X7-00 dan E6-00. sedangkan pembaruan terbaru disebut Symbian Belle. semua ponsel Symbian ^3 bisa diupgrade ke Symbian Belle.
 
-----------------------------------------------------------------------------------------------------------------
-
 Android juga menjadi pilihan bagi perusahaan teknologi yang menginginkan sistem operasi berbiaya rendah, bisa dikustomisasi, dan ringan untuk perangkat berteknologi tinggi tanpa harus mengembangkannya dari awal. Sifat Android yang terbuka juga telah mendorong munculnya sejumlah besar komunitas pengembang aplikasi untuk menggunakan kode sumber terbuka sebagai dasar proyek pembuatan aplikasi, dengan menambahkan fitur-fitur baru bagi pengguna tingkat lanjut atau mengoperasikan Android pada perangkat yang secara resmi dirilis dengan menggunakan sistem operasi lain.
 
-Pada **November 2013**, **Android** menguasai **pangsa pasar telepon pintar global**, yang dipimpin oleh produk-produk Samsung, dengan **persentase 64%** pada bulan **Maret 2013**. Pada **Juli 2013**, terdapat **11.868 perangkat Android berbeda dengan beragam versi**. Keberhasilan sistem operasi ini juga menjadikannya sebagai target ligitasi paten "perang telepon pintar" antar perusahaan-perusahaan teknologi. Hingga bulan Mei 2013, total 900 juta perangkat Android telah diaktifkan di seluruh dunia, dan 48 miliar aplikasi telah dipasang dari Google Play.
+Pada **November 2013**, **Android** menguasai **pangsa pasar telepon pintar global**, yang dipimpin oleh produk-produk Samsung, dengan **persentase 64%** pada bulan **Maret 2013**. Pada **Juli 2013**, terdapat **11.868 perangkat Android berbeda dengan beragam versi**. 
+
+![](https://github.com/septiyadii/Fundamental-of-Android/blob/master/pictures/android-everview/android.jpg)
+
+Keberhasilan sistem operasi ini juga menjadikannya sebagai target ligitasi paten "perang telepon pintar" antar perusahaan-perusahaan teknologi. Hingga bulan Mei 2013, total 900 juta perangkat Android telah diaktifkan di seluruh dunia, dan 48 miliar aplikasi telah dipasang dari Google Play.
