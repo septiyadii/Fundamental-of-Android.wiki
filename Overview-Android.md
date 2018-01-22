@@ -1,4 +1,4 @@
-# History & Overview Android
+# Overview Android
 `Android` adalah sistem operasi dengan `sumber terbuka`, dan Google me`rilis` kodenya di bawah `Lisensi Apache`. Kode dengan sumber terbuka dan lisensi perizinan pada Android memungkinkan perangkat lunak untuk dimodifikasi secara bebas dan didistribusikan oleh para pembuat perangkat, operator nirkabel, dan pengembang aplikasi. Selain itu, Android memiliki sejumlah besar komunitas pengembang aplikasi (apps) yang memperluas fungsionalitas perangkat, umumnya ditulis dalam versi kustomisasi bahasa pemrograman Java.
 
 ![](https://github.com/septiyadii/Fundamental-of-Android/blob/5b7c3ac385d78f22de30b205239e6c9123e9af9f/pictures/android-everview/apache2.png)
